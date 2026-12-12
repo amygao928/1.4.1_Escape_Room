@@ -49,3 +49,17 @@ Daily Progress:
 - submission process
 
 Challenges:
+
+
+Status Tracking:
+Task    Start Date    Finish Date
+#1        12/7          12/8
+#2        12/7          12/8
+#3        12/8          12/9
+#4        12/8          12/9
+#5        12/8          12/9
+#6        12/8          12/9
+#7        12/9          12/11
+#8        12/10         12/11
+#9        12/10         12/11
+video     12/11         12/11
