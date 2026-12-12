@@ -42,5 +42,10 @@ Daily Progress:
 - Aditi lead+finish Todo #8
 - Amy lead+finish Todo #9
 
+12/14:
+- record video
+
+12/15:
+- submission process
 
 Challenges:
