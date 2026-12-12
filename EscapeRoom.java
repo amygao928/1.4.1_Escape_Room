@@ -78,9 +78,9 @@ public class EscapeRoom
       System.out.print("Enter command:");
       String command = UserInput.getValidInput(validCommands);
 
-		// Task #2: quit the game
+      // Task #2: quit the game
       if (command.equals("quit") || command.equals("q")){
-        game.endGame(); }
+        play = false; }
 
       // Task #3: move player one space
       else if (command.equals("right") || command.equals("r")){
@@ -104,8 +104,14 @@ public class EscapeRoom
 
       // Task #7: Replay
       else if (command.equals("replay")){
-        System.out.println("steps: " + game.getSteps());
-        score += game.replay(); }
+        System.out.println("steps: "+game.getSteps());
+        score+=game.replay(); }
+
+      // Task #9: Show a help message with all the valid commands
+      else if (command.equals("help") || command.equals("?")){
+        System.out.println("Valid commands:");
+        for (String a : validCommands){
+            System.out.println(a);}}
       
     }
 
